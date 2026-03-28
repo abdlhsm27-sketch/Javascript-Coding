@@ -1,0 +1,86 @@
+body {
+    background-color: yellow;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    transition: background-color 0.5s ease-in-out;
+}
+h1, h2 {
+    color: #8a6d00;
+    transition: 0.3s ease;
+}
+input {
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+input:focus {
+    border-bottom: 2px solid #ff6600;
+    transform: scale(1.05);
+}
+button {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: lightgray;
+
+    transition: transform 0.35s ease-in-out,
+                box-shadow 0.35s ease-in-out,
+                background-color 0.3s ease,
+                color 0.3s ease;
+}
+button:hover {
+    transform: scale(1.15);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+button:active {
+    transform: scale(1.05);
+}
+.Submitbtn:hover {
+    background-color: green;
+    color: white;
+}
+.Resetbtn:hover {
+    background-color: red;
+    color: white;
+}
+.input-group {
+    position: relative;
+    width: 60%;
+    margin: 20px auto;
+}
+.input-group input {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    background: transparent;
+    transition: 0.3s;
+}
+.input-group label {
+    position: absolute;
+    left: 10px;
+    top: 12px;
+    color: gray;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+.input-group input:focus + label,
+.input-group input:valid + label {
+    top: -10px;
+    font-size: 12px;
+    color: #ff6600;
+}
+.input-group input:focus {
+    border-bottom: 2px solid #ff6600;
+}

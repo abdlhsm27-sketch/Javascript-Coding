@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Coding Activity</title>
+</head>
+<link rel="stylesheet" href="./css/style.css"/>
+<body>
+
+  <h1 id="mainHeading">Javascript Coding</h1>
+
+  <button onclick="changeBackgroundColor()">
+    Change Background Color
+  </button>
+
+  <h2>Form Validation</h2>
+
+  <form onsubmit="return validateForm()">
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" />
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter your email" />
+    <br><br>
+
+    <button type="submit" class="Submitbtn">Submit</button>
+    <ul></ul>
+    <button type="Reset" class="Resetbtn">Reset</button>
+  </form>
+
+  <p id="errorMessage" style="color:red;"></p>
+
+  <script>
+    function changeBackgroundColor() {
+      const colors = ["pink", "orange", "blue"];
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      document.body.style.backgroundColor = randomColor;
+      console.log(randomColor);
+    }
+
+    function validateForm() {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const errorMessage = document.getElementById("errorMessage");
+
+      if (name === "" || email === "") {
+        errorMessage.textContent = "Both fields are required.";
+        return false;
+      } else {
+        errorMessage.textContent = "";
+        alert("Form Submitted Successfully!");
+        return true;
+      }
+    }
+  </script>
+
+</body>
+</html>
